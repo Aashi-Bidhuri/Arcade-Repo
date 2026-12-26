@@ -43,7 +43,7 @@ def store_game():
         if game_name.lower() == game_list[key][0].lower():
             exist = True
     if exist:
-        print("Sorry, game already exists in the arcade---you cannot overwrite the entry.")
+        print("Sorry, game already exists in the database---you cannot overwrite the entry.")
         lower_break()
         return
     game_information_list.append(game_name)
@@ -202,11 +202,11 @@ def search_database():
     for key in game_list:
         if v_search_name.lower() == (game_list[key][0]).lower():
             found = True
-            search_learn =  input("This title exists in the arcade! Would you like to know about this game? ")
+            search_learn =  input("This title exists in the database! Would you like to know about this game? ")
             if search_learn.lower() == "yes":
                 print(game_list[key][0] + " is a " + game_list[key][3] + " game which costs $" + str(game_list[key][2]) + ", and is a(n) " + (", ").join(game_list[key][4:(len(game_list[key]) - 1)]) + " and " + game_list[key][len(game_list[key]) - 1] + " game! It is rated " + game_list[key][1] + ".")
     if not found:
-        print("Sorry, that game does not exist in the arcade yet.")     
+        print("Sorry, that game does not exist in the database yet.")     
     lower_break()
 
 
