@@ -1,0 +1,85 @@
+{
+    "0": ["Logic Town", "4.5/5", 9.99, "digital", "singleplayer", "casual", "strategy"],
+        
+    "1": ["LOK Digital", "4.5/5", 14.99, "digital", "singleplayer", "casual", "puzzle"],
+        
+    "2": ["Deltarune", "4.9/5", 24.99, "digital", "singleplayer", "action-adventure", "fighting", "rpg", "strategy"],
+        
+    "3": ["Breath of the Wild", "5.0/5", 59.99, "digital", "singleplayer", "action-adventure", "strategy", "rpg", "sandbox"],
+    
+    "4": ["Wordle", "4.3/5", 0.00, "digital", "singleplayer", "puzzle", "strategy"],
+    
+    "5": ["Genshin Impact", "4.1/5", 0.00, "digital", "singleplayer", "co-op", "action-adventure", "fighting", "team", "rpg", "rhythm"],
+    
+    "6": ["Is This Seat Taken?", "5.0/5", 9.99, "digital", "singleplayer", "puzzle", "casual", "logic"],
+    
+    "7": ["UNO", "4.7/5", 6.99, "physical", "multiplayer", "card", "survival", "strategy"],
+
+    "8": ["Sequence", "3.3/5", 23.99, "physical", "multiplayer", "strategy", "board", "card", "tile"],
+
+    "9": ["Exploding Kittens", "4.5/5", 24.55, "physical", "multiplayer", "card", "strategy", "survival", "action"],
+
+    "10": ["Minecraft Dungeons", "4.6/5", 19.99, "digital", "singleplayer", "co-op", "action-adventure", "casual", "rpg"],
+
+    "11": ["Roblox", "4.2/5", 0.00, "digital", "singleplayer", "co-op", "casual", "team", "rpg"],
+
+    "12": ["Clue", "4.6/5", 24.99, "physical", "multiplayer", "deduction", "board", "logic", "strategy", "dice"],
+
+    "13": ["Elden Ring", "4.5/5", 59.99, "digital", "singleplayer", "co-op", "action-adventure", "rpg", "sandbox"],
+
+    "14": ["Trees Hate You", "4.6/5", 0.00, "digital", "singleplayer", "casual", "puzzle", "strategy", "survival"],
+
+    "15": ["Rummikub", "4.6/5", 17.99, "physical", "multiplayer", "tile", "strategy", "logic"],
+
+    "16": ["Ticket to Ride Europe", "4.8/5", 49.99, "physical", "multiplayer", "board", "strategy"],
+
+    "17": ["Taco Cat Goat Cheese Pizza", "4.8/5", 9.99, "physical", "card", "multiplayer", "speed"],
+
+    "18": ["Doki Doki Literature Club", "5.0/5", 0.00, "digital", "singleplayer", "adventure", "horror", "rpg", "storytelling"],
+
+    "19": ["Among Us", "4.6/5", 5.00, "digital", "multiplayer", "team", "casual", "deduction", "strategy"],
+
+    "20": ["Skyjo", "4.9/5", 19.99, "physical", "multiplayer", "card", "logic", "strategy", "casual"],
+
+    "21": ["Sorry!", "4.8/5", 9.99, "physical", "multiplayer", "board", "card", "strategy"],
+
+    "22": ["Undertale", "4.6/5", 9.99, "digital", "singleplayer", "rpg", "adventure", "storytelling", "puzzle", "logic", "fighting"],
+
+    "23": ["Connect 4", "4.8/5", 9.00, "physical", "multiplayer", "board", "logic", "strategy", "casual"],
+
+    "24": ["League of Legends", "4.9/5", 0.00, "digital", "multiplayer", "co-op", "action", "strategy", "team", "rpg"],
+
+    "25": ["Fortnite", "4.3/5", 0.00, "digital", "multiplayer", "action", "shooter", "survival", "team", "sandbox"],
+
+    "26": ["Counter-Strike 2", "4.5/5", 14.99, "digital", "multiplayer", "action", "shooter", "team", "strategy"],
+
+    "27": ["Dota 2", "4.7/5", 0.00, "digital", "multiplayer", "action", "strategy", "team", "rpg"],
+
+    "28": ["PUBG: Battlegrounds", "3.0/5", 0.00, "digital", "multiplayer", "action", "shooter", "survival", "team"],
+
+    "29": ["Block Blast", "4.9/5", 0.00, "digital", "singleplayer", "puzzle", "logic", "casual", "tile"],
+
+    "30": ["Marvel Rivals", "3.5/5", 0.00, "digital", "multiplayer", "action", "shooter", "team"],
+
+    "31": ["Geometry Dash", "4.6/5", 4.99, "digital", "singleplayer", "platformer", "rhythm", "singleplayer", "speed"],
+
+    "32": ["Valorant", "4.3/5", 0.00, "digital", "multiplayer", "action", "shooter", "team", "strategy"],
+
+    "33": ["Monopoly", "4.7/5", 19.99, "physical", "multiplayer", "board", "strategy", "dice"],
+
+    "34": ["Charades", "4.8/5", 19.99, "physical", "multiplayer", "team"],
+    
+    "35": ["Minecraft", "4.5/5", 19.99, "digital", "singleplayer", "co-op", "sandbox", "survival", "action-adventure", "strategy", "rpg"],
+
+    "36": ["Battleship", "4.4/5", 19.99, "physical", "multiplayer", "board", "strategy", "deduction", "logic"],
+
+    "37": ["Mastermind", "4.6/5", 19.95, "physical", "multiplayer", "deduction", "logic", "board", "puzzle"],
+
+    "38": ["Mancala", "4.6/5", 24.79, "physical", "multiplayer", "board", "strategy", "logic"],
+
+    "39": ["Pico Park", "4.6/5", 4.99, "digital", "multiplayer", "platformer", "co-op", "team", "puzzle", "strategy", "logic", "casual"],
+
+    "40": ["Resident Evil Requiem", "5.0/5", 55.99, "digital", "singleplayer", "rpg", "horror", "strategy", "action", "survival"],
+    
+    "41": ["Tetris", "5.0/5", 0.00, "digital", "singleplayer", "tile", "speed", "puzzle", "strategy", "survival"]
+}
